@@ -1,6 +1,6 @@
 cask "bengalbot" do
-  version "0.1.0,282"
-  sha256 "d2e734e65b2fb8e961f0aa02c89cb79dbb56f5fa266625404586324e57610cc5"
+  version "0.1.0,284"
+  sha256 "c0eba0fffc8cb805272a59ae7debc4e7e675dbee38c26062aff2f884aeb17912"
 
   url "https://github.com/k-ymmt/homebrew-tap/releases/download/bengalbot-v#{version.csv.first}-#{version.csv.second}/BengalBot-#{version.csv.first}-#{version.csv.second}.zip"
   name "BengalBot"
