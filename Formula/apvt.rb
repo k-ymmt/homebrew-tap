@@ -1,8 +1,8 @@
 class Apvt < Formula
   desc "Shows an AI agent what an iOS Simulator or macOS app's views look like"
   homepage "https://github.com/k-ymmt/apvt"
-  url "https://github.com/k-ymmt/apvt/releases/download/v0.9.0/apvt-macos.tar.gz"
-  sha256 "8ea3decbcd99690fdaf16ee572f8af889f120fd87c182e19f0ea01070b329bfa"
+  url "https://github.com/k-ymmt/apvt/releases/download/v0.9.1/apvt-macos.tar.gz"
+  sha256 "8a56470eaf16a21dab8d8f7958e94f3adb2d991a3685258a97c1708fb156cc82"
   license "MIT"
 
   livecheck do
