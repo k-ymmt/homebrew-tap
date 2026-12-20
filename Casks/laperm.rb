@@ -1,6 +1,6 @@
 cask "laperm" do
-  version "0.1.0,488"
-  sha256 "976bfb6a2dfb606130fa495e99ea427322e4c5bad9af2f179238122c6649d465"
+  version "0.1.0,519"
+  sha256 "e71d857ec6fa1c548c22bee3ae4543088c4f95d625e992f159896ff1825c4471"
 
   url "https://github.com/k-ymmt/homebrew-tap/releases/download/laperm-v#{version.csv.first}-#{version.csv.second}/Laperm-#{version.csv.first}-#{version.csv.second}.zip"
   name "Laperm"
